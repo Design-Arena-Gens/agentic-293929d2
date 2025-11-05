@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+.chapter-content {
+  @apply prose prose-lg max-w-none;
+}
+
+.chapter-content h2 {
+  @apply text-3xl font-bold mt-8 mb-4 text-gray-900;
+}
+
+.chapter-content h3 {
+  @apply text-2xl font-semibold mt-6 mb-3 text-gray-800;
+}
+
+.chapter-content h4 {
+  @apply text-xl font-semibold mt-4 mb-2 text-gray-800;
+}
+
+.chapter-content p {
+  @apply mb-4 leading-relaxed text-gray-700;
+}
+
+.chapter-content ul, .chapter-content ol {
+  @apply mb-4 ml-6;
+}
+
+.chapter-content li {
+  @apply mb-2;
+}
+
+.chapter-content strong {
+  @apply font-semibold text-gray-900;
+}
+
+.chapter-content code {
+  @apply bg-gray-100 px-2 py-1 rounded text-sm font-mono;
+}
+
+.chapter-content blockquote {
+  @apply border-l-4 border-blue-500 pl-4 italic my-4 text-gray-600;
+}
